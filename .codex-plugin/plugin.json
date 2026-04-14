@@ -1,0 +1,35 @@
+{
+  "name": "aseprite-tools",
+  "version": "0.1.0",
+  "description": "Codex plugin for packaging PixelLab-generated pixel art through Aseprite CLI and Lua automation.",
+  "author": {
+    "name": "Alex Meckes"
+  },
+  "keywords": [
+    "aseprite",
+    "pixellab",
+    "pixel-art",
+    "spritesheet",
+    "game-assets"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Aseprite Tools",
+    "shortDescription": "Package, inspect, and export pixel-art assets",
+    "longDescription": "Use Aseprite Tools to turn PixelLab-generated PNG frames into structured .aseprite source files, inspect animation metadata, and export deterministic spritesheets plus JSON for game-engine importers.",
+    "developerName": "Alex Meckes",
+    "category": "Coding",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Import PixelLab PNG frames into a tagged Aseprite source file.",
+      "Inspect an Aseprite file and report animation metadata.",
+      "Export an Aseprite file as a spritesheet plus JSON metadata."
+    ],
+    "brandColor": "#7C3AED"
+  }
+}

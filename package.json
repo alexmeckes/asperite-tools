@@ -1,0 +1,18 @@
+{
+  "name": "aseprite-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "aseprite-tools": "./src/cli.mjs"
+  },
+  "scripts": {
+    "aseprite-tools": "node ./src/cli.mjs",
+    "mcp": "node ./src/mcp-server.mjs",
+    "test:functional": "node ./test/functional.mjs",
+    "test:mcp": "node ./test/mcp-functional.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

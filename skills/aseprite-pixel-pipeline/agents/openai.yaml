@@ -1,0 +1,3 @@
+display_name: Aseprite Pixel Pipeline
+short_description: Package PixelLab frames into Aseprite sources and spritesheets.
+default_prompt: Import these PixelLab frames into Aseprite, inspect the result, and export a spritesheet plus JSON.
